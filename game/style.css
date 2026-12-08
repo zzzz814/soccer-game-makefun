@@ -1,0 +1,24 @@
+/* The page holds one canvas; style.css only scales it to the window, keeping the 16:10 shape. */
+
+html,
+body {
+  margin: 0;
+  height: 100%;
+  background: #0e1a2b;
+  overflow: hidden;
+}
+
+body {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: "Trebuchet MS", "Segoe UI", Verdana, sans-serif;
+}
+
+#pitch {
+  display: block;
+  width: min(100vw, calc(100vh * 1.6));
+  height: auto;
+  aspect-ratio: 1280 / 800;
+  background: #0e1a2b;
+}

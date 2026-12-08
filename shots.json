@@ -1,0 +1,22 @@
+[
+  {
+    "name": "1-cover.jpg",
+    "query": "?shot=cover",
+    "caption": "The title screen over the kickoff scene: both teams lined up, the ball on the centre spot, 0-0 at 2:00."
+  },
+  {
+    "name": "2-play.jpg",
+    "query": "?shot=play",
+    "caption": "Open play: a Harbour winger dribbling up the wing, a team-mate running, two Summit players closing in, 1-0 at 1:12."
+  },
+  {
+    "name": "3-goal.jpg",
+    "query": "?shot=goal",
+    "caption": "The moment of a goal: the ball in the net, the GOAL banner, confetti falling, 2-1 at 0:34."
+  },
+  {
+    "name": "4-final.jpg",
+    "query": "?shot=final",
+    "caption": "Full time: the final score, the result line, the shots count and the play-again prompt."
+  }
+]
